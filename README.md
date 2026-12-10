@@ -1,5 +1,53 @@
 # Bilal Web App
 
+A white-label installment-sales and business management platform for an appliance retailer in Lahore. The project brings product discovery, installment workflows, customer access and business administration into one application.
+
+**Status:** Pre-production. Repository-level builds and tests are documented as passing; live deployment verification and final acceptance remain outstanding.
+
+## Features
+
+- Public product catalogue and business branding management
+- Product and category administration, installment workflows and customer portal
+- Tenant-scoped MongoDB data and media management with S3-compatible storage
+- Server-side sessions, administrator MFA and account security
+- Consent-aware analytics and operational reporting
+- Automated tests and continuous integration
+
+## Technical overview
+
+| Area | Technology |
+| --- | --- |
+| Frontend | Next.js |
+| Backend | Node.js API |
+| Database | MongoDB |
+| Media | S3-compatible object storage |
+| Quality | Automated tests, production build and CI |
+
+## Local development
+
+Configure the backend and frontend using their respective `.env.example` files. In separate terminals:
+
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Use development data only; production configuration requires a real MongoDB replica set, durable object storage and deployment validation.
+
+## Verification
+
+The documented Phase 16 in-repository checkpoint reports 11 backend and 4 frontend unit tests passing, a successful Next.js production build and CI coverage. These are recorded results, not a fresh test run or evidence of a live production deployment. See [deployment verification](PHASE16_DEPLOYMENT_VERIFICATION.md).
+
+<details>
+<summary>Detailed engineering notes, configuration and development history</summary>
+
 White-label installment-sales platform for a Lahore appliance business.
 
 ## Current state
@@ -154,3 +202,9 @@ The seed data is for development/testing only. Production business information, 
 ## License
 
 Private / Proprietary
+
+</details>
+
+## License
+
+Proprietary software. Public repository visibility does not grant permission to redistribute or reuse the code.
